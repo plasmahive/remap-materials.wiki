@@ -12,7 +12,7 @@ Then right click and select the option to Remap Materials.
 <img src="https://github.com/user-attachments/assets/59f30095-65e1-4b59-a6d0-44e8b6c91515" alt="drawing" width="400"/>
 
 <br><br>
-After clicking on Remap Materials, a popup will open with a dropdown to select a material. Select a material here that you want to remap the selected materials to.
+After clicking on Remap Materials, a popup will open with a dropdown to select a material. Select a material here that you want to remap the selected materials to. <br>
 <img src="https://github.com/user-attachments/assets/47fc0e1c-11f0-4875-aee3-11e8bc8396a4" alt="drawing" width="400"/>
 
 <br>
